@@ -56,7 +56,7 @@
 
 <br>
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="330" alt="Programmer Coding Animation"/>
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" alt="Programmer Coding Animation"/>
 
 </div>
 
